@@ -1,0 +1,4 @@
+Week,Domain,Primary_Score,Latency_Sec
+1,Machine Learning,99.55,0.05
+2,Deep Learning,90.95,0.12
+3,RAG Systems,85.0,2.07

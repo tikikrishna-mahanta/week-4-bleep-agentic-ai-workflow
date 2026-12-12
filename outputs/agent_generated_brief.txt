@@ -1,0 +1,6 @@
+AUTONOMOUS AGENT BRIEF
+Goal: Look up Week 1 crop recommendation and Week 2 fashion classification accuracy, calculate (99.55 + 90.95) / 2, and save a summary report.
+
+Findings:
+- Week 1 ML-05 project achieved 99.55% accuracy using Random Forest on 2,200 soil and climate records. | Week 2 DL-09 project achieved 90.95% test accuracy on 10,000 Fashion-MNIST images using a PyTorch CNN.
+- 1 = 1
